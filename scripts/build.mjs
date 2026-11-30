@@ -519,6 +519,8 @@ page({
   desc: "Learn why Orbitra was built, how we check our facts against NASA, ESA and IAU data, and our commitment to free, accessible astronomy education for everyone.",
   graph: [
     { "@type": "AboutPage", "@id": `${SITE}/about#webpage`, url: `${SITE}/about`, name: "About Orbitra", isPartOf: { "@id": `${SITE}/#website` }, about: { "@id": `${SITE}/#organization` }, inLanguage: "en" },
+    { "@type": "Organization", "@id": `${SITE}/#organization`, name: "Orbitra", url: `${SITE}/`, logo: { "@type": "ImageObject", url: `${SITE}/assets/img/icon-512.png`, width: 512, height: 512 } },
+    { "@type": "WebSite", "@id": `${SITE}/#website`, url: `${SITE}/`, name: "Orbitra", description: "An interactive 3D guide to the Solar System.", inLanguage: "en", publisher: { "@id": `${SITE}/#organization` } },
     crumbsLd([["Home", "/"], ["About", "/about"]]),
   ],
   body: `${pageHero([["Home", "/"], ["About", "/about"]], "About us", 'Making the cosmos <span class="grad-text">feel close</span>', "Orbitra is a small educational project with one goal: help anyone understand our Solar System through motion, depth and clear, honest explanations.", "", true)}
