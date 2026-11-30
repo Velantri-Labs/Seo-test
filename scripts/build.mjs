@@ -381,9 +381,10 @@ page({
   desc: "Beginner-friendly astronomy guides: how to see the planets, how to choose your first telescope and how the phases of the Moon work.",
   llm: "Index of Orbitra's beginner astronomy guides.",
   graph: [
-    { "@type": "CollectionPage", "@id": `${SITE}/guides#webpage`, url: `${SITE}/guides`, name: "Astronomy guides", isPartOf: { "@id": `${SITE}/#website` }, inLanguage: "en" },
+    { "@type": "WebSite", "@id": `${SITE}/#website`, url: `${SITE}/`, name: "Orbitra", description: "An interactive 3D guide to the Solar System.", inLanguage: "en", publisher: { "@id": `${SITE}/#organization` } },
+    { "@type": "CollectionPage", "@id": `${SITE}/guides#webpage`, url: `${SITE}/guides`, name: "Astronomy guides", description: "Beginner-friendly astronomy guides: how to see the planets, how to choose your first telescope and how the phases of the Moon work.", image: `${SITE}/assets/img/og-image.png`, isPartOf: { "@id": `${SITE}/#website` }, breadcrumb: { "@id": `${SITE}/guides#breadcrumb` }, inLanguage: "en" },
     { "@type": "ItemList", itemListElement: guides.map((g, i) => ({ "@type": "ListItem", position: i + 1, name: g.title, url: `${SITE}/guides/${g.slug}` })) },
-    crumbsLd([["Home", "/"], ["Guides", "/guides"]]),
+    { ...crumbsLd([["Home", "/"], ["Guides", "/guides"]]), "@id": `${SITE}/guides#breadcrumb` },
   ],
   body: `${pageHero([["Home", "/"], ["Guides", "/guides"]], "Guides", 'Start stargazing <span class="grad-text">tonight</span>', "Practical, jargon-free guides written for complete beginners. No expensive equipment required.")}
     <section class="section" style="padding-top:10px" aria-label="All guides">

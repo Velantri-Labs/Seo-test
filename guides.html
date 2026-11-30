@@ -42,12 +42,28 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": "https://seo-test-teal.vercel.app/#website",
+        "url": "https://seo-test-teal.vercel.app/",
+        "name": "Orbitra",
+        "description": "An interactive 3D guide to the Solar System.",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://seo-test-teal.vercel.app/#organization"
+        }
+      },
+      {
         "@type": "CollectionPage",
         "@id": "https://seo-test-teal.vercel.app/guides#webpage",
         "url": "https://seo-test-teal.vercel.app/guides",
         "name": "Astronomy guides",
+        "description": "Beginner-friendly astronomy guides: how to see the planets, how to choose your first telescope and how the phases of the Moon work.",
+        "image": "https://seo-test-teal.vercel.app/assets/img/og-image.png",
         "isPartOf": {
           "@id": "https://seo-test-teal.vercel.app/#website"
+        },
+        "breadcrumb": {
+          "@id": "https://seo-test-teal.vercel.app/guides#breadcrumb"
         },
         "inLanguage": "en"
       },
@@ -89,7 +105,8 @@
             "name": "Guides",
             "item": "https://seo-test-teal.vercel.app/guides"
           }
-        ]
+        ],
+        "@id": "https://seo-test-teal.vercel.app/guides#breadcrumb"
       }
     ]
   }
