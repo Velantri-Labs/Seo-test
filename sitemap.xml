@@ -152,4 +152,244 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/privacy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/privacy"/>
   </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/Bad_URL_Structure-PAGE</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/Bad_URL_Structure-PAGE"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/Bad_URL_Structure-PAGE"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/blocked-by-robots</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/blocked-by-robots"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/blocked-by-robots"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/broken-links</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/broken-links"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/broken-links"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/canonical-broken</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/canonical-broken"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/canonical-broken"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/canonical-mismatch</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/canonical-mismatch"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/canonical-mismatch"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/deleted-page</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/deleted-page"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/deleted-page"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/duplicate-content</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/duplicate-content"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/duplicate-content"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/duplicate-title-1</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/duplicate-title-1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/duplicate-title-1"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/duplicate-title-2</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/duplicate-title-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/duplicate-title-2"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/heavy-page</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/heavy-page"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/heavy-page"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/invalid-structured-data</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/invalid-structured-data"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/invalid-structured-data"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/keyword-stuffing</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/keyword-stuffing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/keyword-stuffing"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/long-title-and-description</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/long-title-and-description"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/long-title-and-description"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/missing-canonical-and-social</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/missing-canonical-and-social"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/missing-canonical-and-social"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/missing-h1</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/missing-h1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/missing-h1"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/missing-image-alt</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/missing-image-alt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/missing-image-alt"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/missing-meta-description</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/missing-meta-description"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/missing-meta-description"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/missing-title</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/missing-title"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/missing-title"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/missing-viewport-and-lang</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/missing-viewport-and-lang"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/missing-viewport-and-lang"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/mixed-content</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/mixed-content"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/mixed-content"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/multiple-h1</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/multiple-h1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/multiple-h1"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/noindex-in-sitemap</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/noindex-in-sitemap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/noindex-in-sitemap"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/orphan-page</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/orphan-page"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/orphan-page"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/poor-link-text</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/poor-link-text"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/poor-link-text"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/redirect-chain-start</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/redirect-chain-start"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/redirect-chain-start"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/short-title-and-description</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/short-title-and-description"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/short-title-and-description"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/skipped-heading-levels</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/skipped-heading-levels"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/skipped-heading-levels"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/soft-404</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/soft-404"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/soft-404"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/thin-content</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/thin-content"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/thin-content"/>
+  </url>
 </urlset>

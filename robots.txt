@@ -2,6 +2,8 @@
 User-agent: *
 Allow: /
 Disallow: /404
+# SEO Test Lab: intentionally blocked page (also listed in the sitemap, on purpose)
+Disallow: /test-lab/blocked-by-robots
 
 # AI / answer-engine crawlers are welcome (AEO / GEO)
 User-agent: GPTBot

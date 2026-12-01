@@ -24,6 +24,21 @@ A website created for testing **Septuple** SEO checks. It's a static site with n
 
 Every outbound link goes to an external authority domain (NASA, ESA, IAU, Wikipedia, Stellarium). There are no referral or affiliate links.
 
+## SEO Test Lab (intentionally broken pages)
+
+`/test-lab` is the answer key: it lists every intentionally broken page under `/test-lab/*`, the issue on each one, and the finding an SEO tool should report. The rest of the site is built to pass. Issues covered:
+
+- **Meta tags:** missing title or description, duplicate titles, titles and descriptions that are too long or too short, missing canonical and social tags, missing viewport, lang and charset
+- **Headings and content:** missing H1, multiple H1s, skipped heading levels, thin content, keyword stuffing, duplicate content
+- **Images and links:** missing alt text, broken internal and external links, a broken image, poor anchor text, mixed content
+- **Indexing:** a noindex page in the sitemap, a page blocked by robots.txt that's in the sitemap, a canonical pointing elsewhere, a canonical to a 404, a soft 404, invalid structured data, a bad URL format, an orphan page
+- **Redirects (on Vercel only):** a 301→302 chain, a redirect loop, a 302 used for a permanent move, a 404 URL in the sitemap
+- **Performance:** a ~4.8 MB image and a render-blocking script
+
+**Run Septuple against the deployed Vercel URL**, not `npx serve`: the redirects and the per-page headers (no CSP on `/test-lab/mixed-content`, no `charset` in the `Content-Type` of `/test-lab/missing-viewport-and-lang`) only exist on Vercel.
+
+The lab pages come from `scripts/lab.mjs`, and the redirects live in `vercel.json`.
+
 ## Deploy on Vercel
 
 1. Import the repo in Vercel. Set the framework preset to **Other**, leave the build command empty, and use the repo root as the output directory.

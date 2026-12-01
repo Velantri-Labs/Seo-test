@@ -4,7 +4,12 @@
   "trailingSlash": false,
   "redirects": [
     { "source": "/home", "destination": "/", "permanent": true },
-    { "source": "/guide", "destination": "/guides/how-to-see-planets-night-sky", "permanent": true }
+    { "source": "/guide", "destination": "/guides/how-to-see-planets-night-sky", "permanent": true },
+    { "source": "/test-lab/redirect-chain-start", "destination": "/test-lab/redirect-step-2", "statusCode": 301 },
+    { "source": "/test-lab/redirect-step-2", "destination": "/test-lab/redirect-final", "statusCode": 302 },
+    { "source": "/test-lab/redirect-loop-a", "destination": "/test-lab/redirect-loop-b", "statusCode": 301 },
+    { "source": "/test-lab/redirect-loop-b", "destination": "/test-lab/redirect-loop-a", "statusCode": 301 },
+    { "source": "/test-lab/temporary-redirect", "destination": "/planets", "statusCode": 302 }
   ],
   "headers": [
     {
@@ -14,9 +19,18 @@
         { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
         { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()" },
-        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" },
+        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" }
+      ]
+    },
+    {
+      "source": "/((?!test-lab/mixed-content).*)",
+      "headers": [
         { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'" }
       ]
+    },
+    {
+      "source": "/test-lab/missing-viewport-and-lang",
+      "headers": [{ "key": "Content-Type", "value": "text/html" }]
     },
     {
       "source": "/assets/(.*)",

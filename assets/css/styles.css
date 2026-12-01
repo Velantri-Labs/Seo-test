@@ -509,3 +509,4 @@ a.card:hover { text-decoration: none; transform: translateY(-6px); border-color:
   .planet-hero .sphere-wrap { height: 300px; }
 }
 @media (prefers-reduced-motion: reduce) { .sizes .size-bar span { width: var(--w); } }
+@media (max-width: 760px) { .prose table { display: block; overflow-x: auto; white-space: normal; } .prose td, .prose th { min-width: 140px; } }

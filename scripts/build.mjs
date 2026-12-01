@@ -6,6 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { planets, missions, missionFilters, glossary, guides } from "./data.mjs";
+import { buildLab } from "./lab.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = JSON.parse(fs.readFileSync(path.join(root, "scripts/site.json"), "utf8")).url.replace(/\/$/, "");
@@ -106,7 +107,7 @@ function footer() {
         </div>
         <div>
           <h2>Orbitra</h2>
-          <ul><li><a href="/about">About</a></li><li><a href="/#faq">FAQ</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul>
+          <ul><li><a href="/about">About</a></li><li><a href="/#faq">FAQ</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/sitemap.xml">Sitemap</a></li><li><a href="/test-lab">SEO test lab</a></li></ul>
         </div>
       </div>
       <div class="footer-bottom">
@@ -588,6 +589,21 @@ page({
       </div>
     </section>`,
 });
+
+/* ------------------------------------------- SEO test lab (broken pages) */
+const lab = buildLab({ SITE, write, header, footer, esc });
+page({
+  path: "/test-lab", priority: 0.3,
+  title: "SEO Test Lab: Intentionally Broken Pages | Orbitra",
+  desc: "A documented set of intentionally broken pages used to test SEO auditing tools, with the expected finding for each issue.",
+  llm: "Answer key for intentionally broken SEO test pages.",
+  graph: [
+    { "@type": "WebPage", "@id": `${SITE}/test-lab#webpage`, url: `${SITE}/test-lab`, name: "SEO Test Lab", isPartOf: { "@id": `${SITE}/#website` }, inLanguage: "en" },
+    crumbsLd([["Home", "/"], ["SEO Test Lab", "/test-lab"]]),
+  ],
+  body: lab.hubBody,
+});
+for (const p of lab.sitemap) pages.push({ path: p, priority: 0.1, changefreq: "yearly", title: p, lab: true });
 
 /* ------------------------------- inject header/footer into hand-written pages */
 for (const [rel, cur, meta] of [
