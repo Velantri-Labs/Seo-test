@@ -5,7 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { planets, missions, missionFilters, glossary, guides } from "./data.mjs";
+import { planets, missions, missionFilters, glossary, guides, missionGallery } from "./data.mjs";
 import { buildLab } from "./lab.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -127,7 +127,7 @@ const crumbsLd = (items) => ({
 const crumbsHtml = (items) => `<nav class="breadcrumbs" aria-label="Breadcrumb"><ol>${items.map(([name, href], i) => i === items.length - 1 ? `<li aria-current="page">${name}</li>` : `<li><a href="${href}">${name}</a></li>`).join("")}</ol></nav>`;
 
 const pages = []; // for sitemap + llms
-function page({ path: p, title, desc, body, graph = [], robots = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1", type = "website", article, priority = 0.6, changefreq = "monthly", llm, image }) {
+function page({ path: p, title, desc, body, graph = [], robots = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1", type = "website", article, priority = 0.6, changefreq = "monthly", llm, image, headExtra = "", canonical, og: ogOverride = {}, viewport = "width=device-width, initial-scale=1", ldRaw = "" }) {
   const url = SITE + (p === "/" ? "/" : p);
   const noindex = robots.startsWith("noindex");
   const og = image || `${SITE}/assets/img/og-image.png`;
@@ -140,22 +140,22 @@ ${JSON.stringify({ "@context": "https://schema.org", "@graph": graph }, null, 2)
 <html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+${headExtra}  <meta name="viewport" content="${viewport}">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(desc)}">
   <meta name="author" content="Orbitra Team">
   <meta name="robots" content="${robots}">
   <meta name="theme-color" content="#05060f">
-${noindex ? "" : `  <link rel="canonical" href="${url}">
+${noindex ? "" : `  <link rel="canonical" href="${canonical || url}">
   <link rel="alternate" hreflang="en" href="${url}">
   <link rel="alternate" hreflang="x-default" href="${url}">
 `}
-  <meta property="og:type" content="${type}">
+  <meta property="og:type" content="${ogOverride.type ?? type}">
   <meta property="og:site_name" content="Orbitra">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(desc)}">
-  <meta property="og:url" content="${url}">
+  <meta property="og:url" content="${ogOverride.url ?? url}">
   <meta property="og:image" content="${og}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -177,7 +177,7 @@ ${article ? `  <meta property="article:published_time" content="${article.publis
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="/assets/css/styles.css">
-${ld}</head>
+${ld}${ldRaw}</head>
 <body>
 ${header(p)}
   <main id="main">
@@ -252,8 +252,9 @@ planets.forEach((p, i) => {
   const crumbs = [["Home", "/"], ["Planets", "/planets"], [p.name, pathP]];
   page({
     path: pathP, priority: 0.8, type: "article",
+    canonical: `${SITE}/planets/${p.name}`,
     article: { published: `${TODAY}T09:00:00+00:00`, modified: `${TODAY}T09:00:00+00:00`, section: "Planets" },
-    title: `${p.name} Facts: Size, Orbit, Moons & Missions | Orbitra`,
+    title: p.metaTitle ?? `${p.name} Facts: Size, Orbit, Moons & Missions | Orbitra`,
     desc: p.desc,
     llm: `${p.name} — ${p.short}. Key facts, atmosphere, surface, missions and observing tips.`,
     graph: [
@@ -335,6 +336,13 @@ page({
     crumbsLd([["Home", "/"], ["Missions", "/missions"]]),
   ],
   body: `${pageHero([["Home", "/"], ["Missions", "/missions"]], "Space missions", 'Missions that <span class="grad-text">changed everything</span>', "Sixteen journeys — crewed and robotic, from four continents — that took us from the first satellite to the edge of the Solar System. Filter by destination to explore.")}
+    <section class="section" style="padding-top:10px" aria-label="Mission imagery">
+      <div class="container">
+        <div class="grid-3">
+${missionGallery.map((g) => `          <figure class="card"><img src="${g.src}" width="${g.w}" height="${g.h}" loading="lazy" decoding="async"${g.alt ? ` alt="${esc(g.alt)}"` : ""}><figcaption>${g.caption}</figcaption></figure>`).join("\n")}
+        </div>
+      </div>
+    </section>
     <section class="section" style="padding-top:10px" aria-label="Mission list">
       <div class="container">
         <div class="filters" data-filters role="group" aria-label="Filter missions">
@@ -358,6 +366,7 @@ const letters = [...new Set(glossary.map(([t]) => t[0].toUpperCase()))];
 const slugify = (s) => s.toLowerCase().replace(/\(.*?\)/g, "").trim().replace(/[^a-z0-9]+/g, "-").replace(/-$/, "");
 page({
   path: "/glossary", priority: 0.7,
+  viewport: "width=device-width, maximum-scale=1, user-scalable=no",
   title: "Astronomy Glossary: 24 Terms Explained | Orbitra",
   desc: "Plain-English definitions of essential astronomy terms — astronomical unit, ecliptic, opposition, Kuiper belt, Lagrange point, tidal locking and more.",
   llm: "Plain-English definitions of 24 essential astronomy terms (AU, ecliptic, opposition, light-year, Kuiper belt, Lagrange point and more).",
@@ -392,7 +401,7 @@ page({
         <div class="grid-3 reveal-stagger">
 ${guides.map((g) => `          <a class="card reveal" href="/guides/${g.slug}">
             <span class="tag">${g.tag}</span>
-            <h2 style="font-size:24px">${g.title}</h2>
+            <h1 style="font-size:24px">${g.title}</h1>
             <p>${g.summary}</p>
             <div class="meta-row"><span>${g.mins} min read</span><span>Updated ${TODAY}</span></div>
             <span class="more">Read the guide →</span>
@@ -402,7 +411,7 @@ ${guides.map((g) => `          <a class="card reveal" href="/guides/${g.slug}">
     </section>`,
 });
 
-function guidePage(slug, { title, metaTitle, desc, lead, body, faq, extraGraph = [] }) {
+function guidePage(slug, { title, metaTitle, desc, lead, body, faq, extraGraph = [], ldRaw = "" }) {
   const g = guides.find((x) => x.slug === slug);
   const p = `/guides/${slug}`;
   const crumbs = [["Home", "/"], ["Guides", "/guides"], [g.title, p]];
@@ -410,7 +419,7 @@ function guidePage(slug, { title, metaTitle, desc, lead, body, faq, extraGraph =
   page({
     path: p, priority: 0.8, type: "article",
     article: { published: `${TODAY}T09:00:00+00:00`, modified: `${TODAY}T09:00:00+00:00`, section: g.tag },
-    title: metaTitle, desc, llm: g.summary,
+    title: metaTitle, desc, llm: g.summary, ldRaw,
     graph: [
       { "@type": "Article", "@id": `${SITE}${p}#article`, headline: title, description: desc, image: `${SITE}/assets/img/og-image.png`, datePublished: `${TODAY}T09:00:00+00:00`, dateModified: `${TODAY}T09:00:00+00:00`, author: { "@type": "Organization", name: "Orbitra Team", url: `${SITE}/about` }, publisher: { "@id": `${SITE}/#organization` }, mainEntityOfPage: `${SITE}${p}`, inLanguage: "en" },
       ...(faq ? [faqLd(`${SITE}${p}#faq`, faq)] : []),
@@ -490,6 +499,10 @@ guidePage("moon-phases-explained", {
   metaTitle: "Moon Phases Explained: All 8 Phases in Order | Orbitra",
   desc: "Why does the Moon change shape? Learn the eight Moon phases in order, the 29.5-day cycle, why we see one side and the best phase for observing.",
   lead: "The Moon doesn't change shape — our view of its sunlit half does. Here's how the 29.5-day cycle works and how to make the most of each phase.",
+  ldRaw: `  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "HowTo", "name": "How to follow the phases of the Moon", "step": [${phases.map(([n, d]) => `{"@type": "HowToStep", "name": "${n}", "text": "${d}"}`).join(", ")},]}
+  </script>
+`,
   extraGraph: [{ "@type": "ItemList", name: "The eight phases of the Moon", itemListElement: phases.map(([n], i) => ({ "@type": "ListItem", position: i + 1, name: n })) }],
   body: `          <nav class="toc" aria-label="Table of contents"><strong>In this guide</strong><ol><li><a href="#why">Why the Moon has phases</a></li><li><a href="#eight">The eight phases in order</a></li><li><a href="#same-side">Why we always see the same side</a></li><li><a href="#eclipses">Phases and eclipses</a></li><li><a href="#observing">Best time to observe</a></li></ol></nav>
           <h2 id="why">Why the Moon has phases</h2>
@@ -516,6 +529,8 @@ ${phases.map(([n, d]) => `            <li><strong>${n}.</strong> ${d}</li>`).joi
 /* ------------------------------------------------------- about / legal */
 page({
   path: "/about", priority: 0.6,
+  // kept from the old CMS export
+  headExtra: '  <meta name="description" content="">\n',
   title: "About Orbitra — Our Mission to Make Astronomy Accessible",
   desc: "Learn why Orbitra was built, how we check our facts against NASA, ESA and IAU data, and our commitment to free, accessible astronomy education for everyone.",
   graph: [
@@ -554,6 +569,7 @@ page({
 
 page({
   path: "/privacy", priority: 0.3, changefreq: "yearly",
+  og: { url: "", type: "" },
   title: "Privacy Notice | Orbitra",
   desc: "Orbitra's privacy notice: we use no accounts, no tracking cookies and no advertising. Learn what limited technical data our hosting provider may process.",
   graph: [

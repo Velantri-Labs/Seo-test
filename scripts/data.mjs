@@ -104,7 +104,7 @@ export const planets = [
     diameterKm: 116460,
   },
   {
-    slug: "uranus", name: "Uranus", type: "Ice giant", short: "The tilted ice giant that rolls around the Sun",
+    slug: "uranus", name: "Uranus", metaTitle: "", type: "Ice giant", short: "The tilted ice giant that rolls around the Sun",
     desc: "Uranus facts: the sideways-tilted ice giant's size, orbit, extreme seasons, faint rings and moons, its discovery by William Herschel and the Voyager 2 flyby.",
     intro: [
       "Uranus is the seventh planet from the Sun and the first discovered with a telescope, by William Herschel in 1781. Its pale cyan colour comes from methane in its atmosphere, which absorbs red light.",
@@ -185,6 +185,12 @@ export const glossary = [
   ["Retrograde motion", "The apparent backwards (westward) drift of a planet against the stars, caused by Earth overtaking it in its orbit."],
   ["Terrestrial planet", "A rocky planet with a solid surface. Mercury, Venus, Earth and Mars are the terrestrial planets."],
   ["Tidal locking", "When an object's rotation matches its orbital period, so it always shows the same face to its partner — as the Moon does to Earth."],
+];
+
+export const missionGallery = [
+  { src: "/assets/img/solar-system-diagram.svg", w: 1200, h: 520, alt: "Diagram of the eight planets in order from the Sun", caption: "Where each mission went: the planets in order from the Sun." },
+  { src: "/assets/img/og-image.png", w: 1200, h: 630, alt: "A glowing planet with an orbit ring on a starfield", caption: "Robotic explorers have now visited every planet in the Solar System." },
+  { src: "/assets/img/icon-512.png", w: 512, h: 512, caption: "The Orbitra mission tracker badge used on every mission card." },
 ];
 
 export const guides = [

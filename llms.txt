@@ -18,7 +18,7 @@
 - [Mercury Facts: Size, Orbit, Moons & Missions](https://seo-test-teal.vercel.app/planets/mercury): Mercury — The swift, scorched innermost world. Key facts, atmosphere, surface, missions and observing tips.
 - [Neptune Facts: Size, Orbit, Moons & Missions](https://seo-test-teal.vercel.app/planets/neptune): Neptune — The windswept blue world at the edge. Key facts, atmosphere, surface, missions and observing tips.
 - [Saturn Facts: Size, Orbit, Moons & Missions](https://seo-test-teal.vercel.app/planets/saturn): Saturn — The jewel of the Solar System. Key facts, atmosphere, surface, missions and observing tips.
-- [Uranus Facts: Size, Orbit, Moons & Missions](https://seo-test-teal.vercel.app/planets/uranus): Uranus — The tilted ice giant that rolls around the Sun. Key facts, atmosphere, surface, missions and observing tips.
+- [](https://seo-test-teal.vercel.app/planets/uranus): Uranus — The tilted ice giant that rolls around the Sun. Key facts, atmosphere, surface, missions and observing tips.
 - [Venus Facts: Size, Orbit, Moons & Missions](https://seo-test-teal.vercel.app/planets/venus): Venus — Earth's scorching, cloud-wrapped twin. Key facts, atmosphere, surface, missions and observing tips.
 
 ## Guides
