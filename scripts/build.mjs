@@ -366,7 +366,7 @@ const letters = [...new Set(glossary.map(([t]) => t[0].toUpperCase()))];
 const slugify = (s) => s.toLowerCase().replace(/\(.*?\)/g, "").trim().replace(/[^a-z0-9]+/g, "-").replace(/-$/, "");
 page({
   path: "/glossary", priority: 0.7,
-  viewport: "width=device-width, maximum-scale=1, user-scalable=no",
+  viewport: "width=device-width, initial-scale=1",
   title: "Astronomy Glossary: 24 Terms Explained | Orbitra",
   desc: "Plain-English definitions of essential astronomy terms — astronomical unit, ecliptic, opposition, Kuiper belt, Lagrange point, tidal locking and more.",
   llm: "Plain-English definitions of 24 essential astronomy terms (AU, ecliptic, opposition, light-year, Kuiper belt, Lagrange point and more).",
