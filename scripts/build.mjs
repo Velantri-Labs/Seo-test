@@ -623,7 +623,7 @@ for (const p of lab.sitemap) pages.push({ path: p, priority: 0.1, changefreq: "y
 
 /* ------------------------------- inject header/footer into hand-written pages */
 for (const [rel, cur, meta] of [
-  ["index.html", "/", { priority: 1.0, changefreq: "weekly", title: "Orbitra — Explore the Solar System in Interactive 3D", llm: "Home: scroll-driven 3D tour of Mercury to Neptune, planet size comparison, statistics, a 1957–2021 exploration timeline, featured guides and an FAQ." }],
+  ["index.html", "/", { priority: 1.0, changefreq: "weekly", title: "Orbitra — Tour the Solar System in Interactive 3D", llm: "Home: scroll-driven 3D tour of Mercury to Neptune, planet size comparison, statistics, a 1957–2021 exploration timeline, featured guides and an FAQ." }],
   ["guides/how-to-see-planets-night-sky.html", "/guides/how-to-see-planets-night-sky", { priority: 0.8, changefreq: "monthly", title: "How to see the planets in the night sky", llm: guides[0].summary }],
 ]) {
   const file = path.join(root, rel);
