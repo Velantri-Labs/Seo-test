@@ -537,7 +537,7 @@ page({
     { "@type": "AboutPage", "@id": `${SITE}/about#webpage`, url: `${SITE}/about`, name: "About Orbitra", isPartOf: { "@id": `${SITE}/#website` }, about: { "@id": `${SITE}/#organization` }, inLanguage: "en" },
     crumbsLd([["Home", "/"], ["About", "/about"]]),
   ],
-  body: `${pageHero([["Home", "/"], ["About", "/about"]], "About us", 'Making the cosmos <span class="grad-text">feel close</span>', "Orbitra is a small educational project with one goal: help anyone understand our Solar System through motion, depth and clear, honest explanations.", "", true)}
+  body: `${pageHero([["Home", "/"], ["About", "/about"]], "About us", 'Bringing the cosmos <span class="grad-text">within reach</span>', "Orbitra is a small educational project with one goal: help anyone understand our Solar System through motion, depth and clear, honest explanations.", "", true)}
     <section class="section" style="padding-top:0" aria-label="Orbitra in numbers">
       <div class="container">
         <div class="stats reveal-stagger">
@@ -559,7 +559,7 @@ page({
           <li><strong>Free forever.</strong> No accounts, no paywalls and no advertising.</li>
           <li><strong>Accessible.</strong> Semantic HTML, keyboard-friendly menus and full support for reduced-motion preferences.</li>
           <li><strong>Lightweight.</strong> No frameworks or heavy libraries — the 3D effects are hand-written for speed.</li>
-          <li><strong>Private.</strong> We don't use tracking cookies. Read our <a href="/privacy">privacy notice</a>.</li>
+          <li><strong>Private.</strong> We never use tracking cookies or analytics. Read our <a href="/privacy">privacy notice</a>.</li>
         </ul>
         <h2>Start exploring</h2>
         <p>Take the <a href="/#planets">3D planet tour</a>, browse <a href="/planets">all eight planets</a>, read about <a href="/missions">the missions that changed astronomy</a> or learn <a href="/guides/how-to-see-planets-night-sky">how to see the planets yourself</a>.</p>
