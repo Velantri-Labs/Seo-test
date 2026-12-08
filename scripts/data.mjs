@@ -54,14 +54,14 @@ export const planets = [
   },
   {
     slug: "mars", name: "Mars", type: "Terrestrial planet", short: "The dusty red planet of giant volcanoes",
-    desc: "Mars facts: the red planet's size, orbit, moons, Olympus Mons, the search for past life, rovers like Perseverance, and when to see it.",
+    desc: "Mars facts: the red planet's size, orbit, two small moons, Olympus Mons, the search for past life, rovers like Perseverance, and when to see it.",
     intro: [
       "Mars is the fourth planet from the Sun — a cold, dusty desert world with a thin atmosphere. Iron oxide (rust) in its soil gives it the distinctive red colour that earned it the name of the Roman god of war.",
       "Billions of years ago Mars was warmer and wetter, with rivers, lakes and possibly a shallow ocean. That watery past makes it one of the best places to search for signs of ancient life.",
     ],
     facts: { Diameter: "6,779 km", Mass: "0.107 × Earth", Gravity: "3.71 m/s²", "Distance from Sun": "227.9 million km", "Orbital period": "687 days", "Day length": "24 h 37 min", Moons: "2", "Average temp.": "~−63 °C" },
     atmosphere: "The thin atmosphere is about 95% carbon dioxide, with surface pressure less than 1% of Earth's. Planet-wide dust storms can hide the surface for weeks.",
-    surface: "Mars hosts Olympus Mons, the tallest volcano in the Solar System at around 22 km high, and Valles Marineris, a canyon system over 4,000 km long. Its poles are capped with water ice and frozen carbon dioxide.",
+    surface: "Mars hosts Olympus Mons, the highest volcano known anywhere in the Solar System at around 22 km high, and Valles Marineris, a canyon system over 4,000 km long. Its poles are capped with water ice and frozen carbon dioxide.",
     highlights: ["Its two small moons, Phobos and Deimos, may be captured asteroids.", "Sunsets on Mars appear blue because of how fine dust scatters light.", "Ingenuity made the first powered flight on another planet in 2021."],
     missions: [["Viking 1", "1976", "First US lander to operate successfully on the Martian surface."], ["Curiosity", "2012–today", "A car-sized rover exploring Gale Crater and finding evidence of ancient lakes."], ["Perseverance", "2021–today", "Collecting rock samples in Jezero Crater for possible future return to Earth."]],
     observe: "Mars looks like a steady orange-red star. It is brightest and largest around opposition, which happens roughly every 26 months, when Earth passes between Mars and the Sun.",
