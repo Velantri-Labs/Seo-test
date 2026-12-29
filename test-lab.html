@@ -194,6 +194,16 @@
             <tr><td><a href="/test-lab/heavy-page">/test-lab/heavy-page</a></td><td>~4.8 MB unoptimised image + render-blocking script in &lt;head&gt;</td><td>Large page size, render-blocking resources, slow LCP</td><td>Yes</td></tr>
           </tbody>
         </table>
+        <h2>AI</h2>
+        <table>
+          <thead><tr><th scope="col">Test page</th><th scope="col">What's wrong</th><th scope="col">Expected finding</th><th scope="col">In sitemap</th></tr></thead>
+          <tbody>
+            <tr><td><a href="/test-lab/hidden-ai-instructions">/test-lab/hidden-ai-instructions</a></td><td>Two hidden elements contain instructions to AI tools (hidden attribute, display:none)</td><td>Hidden text that gives instructions to AI, in 2 places</td><td>Yes</td></tr>
+            <tr><td><a href="/test-lab/hidden-text-harmless">/test-lab/hidden-text-harmless</a></td><td>Hidden text that is normal: a screen reader label, a closed cookie notice and a closed menu</td><td>No finding (checks for false alarms)</td><td>Yes</td></tr>
+            <tr><td><a href="/test-lab/ai-training-opt-out">/test-lab/ai-training-opt-out</a></td><td>robots.txt opts this page out of AI training with the draft __usage_ai-training signal</td><td>Draft AI training signal asks not to use this page</td><td>Yes</td></tr>
+            <tr><td><a href="/test-lab/firewall-blocks-ai-crawlers">/test-lab/firewall-blocks-ai-crawlers</a></td><td>robots.txt allows GPTBot and ClaudeBot, but middleware.js answers them with 403</td><td>A firewall may be blocking GPTBot and ClaudeBot</td><td>Yes</td></tr>
+          </tbody>
+        </table>
         <h2>Redirects</h2>
         <table>
           <thead><tr><th scope="col">Test page</th><th scope="col">What's wrong</th><th scope="col">Expected finding</th><th scope="col">In sitemap</th></tr></thead>
