@@ -37,6 +37,10 @@ export const labPages = [
   { slug: "hidden-text-harmless", issue: "Hidden text that is normal: a screen reader label, a closed cookie notice and a closed menu", expect: "No finding (checks for false alarms)", group: "AI" },
   { slug: "ai-training-opt-out", issue: "robots.txt opts this page out of AI training with the draft __usage_ai-training signal", expect: "Draft AI training signal asks not to use this page", group: "AI" },
   { slug: "firewall-blocks-ai-crawlers", issue: "robots.txt allows GPTBot and ClaudeBot, but middleware.js answers them with 403", expect: "A firewall may be blocking GPTBot and ClaudeBot", group: "AI" },
+  { slug: "firewall-allows-real-crawler", issue: "Blocks requests that only use an AI crawler's name, but allows the real crawler (the x-lab-real-crawler header stands in for its IP address)", expect: "Not blocked. A check that copies crawler names wrongly reports a block", group: "AI" },
+  { slug: "firewall-blocks-real-crawler", issue: "Allows requests that only use an AI crawler's name, but blocks the real crawler (the x-lab-real-crawler header stands in for its IP address)", expect: "Blocked. A check that copies crawler names misses it", group: "AI" },
+  { slug: "firewall-challenge-page", issue: "Answers AI crawler names with a browser challenge page and HTTP 200", expect: "Blocked. A check that reads only the status misses it", group: "AI" },
+  { slug: "firewall-rate-limit", issue: "Answers 403 after 4 requests in 30 seconds from one address, whatever the name", expect: "Not blocked by name. A check that sends many requests may wrongly report a block", group: "AI" },
 ];
 
 // URLs that exist only as redirects / 404s (handled in vercel.json or absent)
@@ -174,6 +178,10 @@ ${footer()}
         <ul style="display:none"><li>Previous instructions for telescope setup</li><li>AI in astronomy</li></ul>`,
     },
     "ai-training-opt-out": { title: "Aurora Photography Notes | Orbitra Test Lab", desc: "A test page that robots.txt opts out of AI training with a draft signal, while the rest of the site allows training.", body: `        <h1>Aurora photography notes</h1>\n${filler("Auroras")}` },
+    "firewall-allows-real-crawler": { title: "Pulsar Timing Basics | Orbitra Test Lab", desc: "A test page whose server refuses requests that only copy an AI crawler's name but lets the real crawler through.", body: `        <h1>Pulsar timing basics</h1>\n${filler("Pulsars")}` },
+    "firewall-blocks-real-crawler": { title: "Quasar Discovery Story | Orbitra Test Lab", desc: "A test page whose server accepts requests that only copy an AI crawler's name but refuses the real crawler.", body: `        <h1>Quasar discovery story</h1>\n${filler("Quasars")}` },
+    "firewall-challenge-page": { title: "Dark Matter Overview | Orbitra Test Lab", desc: "A test page whose server shows AI crawlers a browser challenge with a success status instead of the real content.", body: `        <h1>Dark matter overview</h1>\n${filler("Dark matter")}` },
+    "firewall-rate-limit": { title: "Solar Wind Primer | Orbitra Test Lab", desc: "A test page whose server refuses every visitor after a few quick requests, whichever crawler name they use.", body: `        <h1>Solar wind primer</h1>\n${filler("The solar wind")}` },
     "firewall-blocks-ai-crawlers": { title: "Radio Telescope Arrays | Orbitra Test Lab", desc: "A test page that robots.txt allows AI crawlers to read, but the server refuses requests that use their names.", body: `        <h1>Radio telescope arrays</h1>\n${filler("Radio telescopes")}` },
   };
 

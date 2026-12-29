@@ -202,6 +202,10 @@
             <tr><td><a href="/test-lab/hidden-text-harmless">/test-lab/hidden-text-harmless</a></td><td>Hidden text that is normal: a screen reader label, a closed cookie notice and a closed menu</td><td>No finding (checks for false alarms)</td><td>Yes</td></tr>
             <tr><td><a href="/test-lab/ai-training-opt-out">/test-lab/ai-training-opt-out</a></td><td>robots.txt opts this page out of AI training with the draft __usage_ai-training signal</td><td>Draft AI training signal asks not to use this page</td><td>Yes</td></tr>
             <tr><td><a href="/test-lab/firewall-blocks-ai-crawlers">/test-lab/firewall-blocks-ai-crawlers</a></td><td>robots.txt allows GPTBot and ClaudeBot, but middleware.js answers them with 403</td><td>A firewall may be blocking GPTBot and ClaudeBot</td><td>Yes</td></tr>
+            <tr><td><a href="/test-lab/firewall-allows-real-crawler">/test-lab/firewall-allows-real-crawler</a></td><td>Blocks requests that only use an AI crawler's name, but allows the real crawler (the x-lab-real-crawler header stands in for its IP address)</td><td>Not blocked. A check that copies crawler names wrongly reports a block</td><td>Yes</td></tr>
+            <tr><td><a href="/test-lab/firewall-blocks-real-crawler">/test-lab/firewall-blocks-real-crawler</a></td><td>Allows requests that only use an AI crawler's name, but blocks the real crawler (the x-lab-real-crawler header stands in for its IP address)</td><td>Blocked. A check that copies crawler names misses it</td><td>Yes</td></tr>
+            <tr><td><a href="/test-lab/firewall-challenge-page">/test-lab/firewall-challenge-page</a></td><td>Answers AI crawler names with a browser challenge page and HTTP 200</td><td>Blocked. A check that reads only the status misses it</td><td>Yes</td></tr>
+            <tr><td><a href="/test-lab/firewall-rate-limit">/test-lab/firewall-rate-limit</a></td><td>Answers 403 after 4 requests in 30 seconds from one address, whatever the name</td><td>Not blocked by name. A check that sends many requests may wrongly report a block</td><td>Yes</td></tr>
           </tbody>
         </table>
         <h2>Redirects</h2>

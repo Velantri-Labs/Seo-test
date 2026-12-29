@@ -241,12 +241,44 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/duplicate-title-2"/>
   </url>
   <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/firewall-allows-real-crawler</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/firewall-allows-real-crawler"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/firewall-allows-real-crawler"/>
+  </url>
+  <url>
     <loc>https://seo-test-teal.vercel.app/test-lab/firewall-blocks-ai-crawlers</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.1</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/firewall-blocks-ai-crawlers"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/firewall-blocks-ai-crawlers"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/firewall-blocks-real-crawler</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/firewall-blocks-real-crawler"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/firewall-blocks-real-crawler"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/firewall-challenge-page</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/firewall-challenge-page"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/firewall-challenge-page"/>
+  </url>
+  <url>
+    <loc>https://seo-test-teal.vercel.app/test-lab/firewall-rate-limit</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seo-test-teal.vercel.app/test-lab/firewall-rate-limit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seo-test-teal.vercel.app/test-lab/firewall-rate-limit"/>
   </url>
   <url>
     <loc>https://seo-test-teal.vercel.app/test-lab/heavy-page</loc>
