@@ -34,6 +34,7 @@ Every outbound link goes to an external authority domain (NASA, ESA, IAU, Wikipe
 - **Indexing:** a noindex page in the sitemap, a page blocked by robots.txt that's in the sitemap, a canonical pointing elsewhere, a canonical to a 404, a soft 404, invalid structured data, a bad URL format, an orphan page
 - **Redirects (on Vercel only):** a 301→302 chain, a redirect loop, a 302 used for a permanent move, a 404 URL in the sitemap
 - **Performance:** a ~4.8 MB image and a render-blocking script
+- **AI:** hidden text that gives instructions to AI, harmless hidden text that should not be reported, a page opted out of AI training in robots.txt, and a page that answers GPTBot and ClaudeBot with 403 (on Vercel only, from `middleware.js`)
 
 **Run Septuple against the deployed Vercel URL**, not `npx serve`: the redirects and the per-page headers (no CSP on `/test-lab/mixed-content`, no `charset` in the `Content-Type` of `/test-lab/missing-viewport-and-lang`) only exist on Vercel.
 

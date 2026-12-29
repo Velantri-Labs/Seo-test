@@ -21,4 +21,10 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
+# SEO Test Lab: draft AI training signal, opting out one page
+# https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/
+User-agent: __usage_ai-training
+Allow: /
+Disallow: /test-lab/ai-training-opt-out
+
 Sitemap: https://seo-test-teal.vercel.app/sitemap.xml
